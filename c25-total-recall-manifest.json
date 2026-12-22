@@ -1,0 +1,19 @@
+{
+  "repo": "Constellation25/c25-termux-addon",
+  "stack": [
+    ".md(2)",
+    ".json(2)",
+    ".yml(1)",
+    ".gitignore(1)"
+  ],
+  "what_it_does": "c25-termux-addon \u2014 Constellation25",
+  "file_count": 12,
+  "gh_pages_url": "https://constellation25.github.io/c25-termux-addon/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-termux-addon/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-termux-addon/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-termux-addon/INDEX_DISCOVERY.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-termux-addon/README.md"
+  ],
+  "synced_at": "2026-12-21T21:13:46.464682"
+}
